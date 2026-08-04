@@ -25,7 +25,8 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
  * - security: Security level for the RPC handler
  */
 static struct zmk_rpc_custom_subsystem_meta template_feature_meta = {
-    ZMK_RPC_CUSTOM_SUBSYSTEM_UI_URLS("http://localhost:5173"),
+    ZMK_RPC_CUSTOM_SUBSYSTEM_UI_URLS(
+        "https://rpatel2023.github.io/zmk-behavior-runtime-sensor-rotate/"),
     .security = ZMK_STUDIO_RPC_HANDLER_SECURED,
 };
 
